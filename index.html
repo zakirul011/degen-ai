@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DegenAI</title>
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/img/fav/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/fav/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/img/fav/favicon-16x16.png">
+  <link rel="manifest" href="assets/img/fav/site.webmanifest">
+  <!-- css-start -->
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="assets/css/swiper.min.css" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/responsive.css" />
+  <!-- css-start-end -->
+</head>
+
+<body class="dark-bg">
+
+  <!-- header-start -->
+  <div class="header-holder"></div>
+  <header class="header">
+    <nav class="navbar navbar-expand-lg bg-transparent navbar-dark">
+      <div class="container">
+        <a class="navbar-brand" href="index.html"><img src="assets/img/logo-degenai.svg" alt=""></a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active " aria-current="page" href="#home">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link " href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link " href="#tokenomics">Tokenomics</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link " href="#roadmap">Roadmap</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="https://medium.com/@aidegenerate">Medium</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <!-- header-start-end -->
+
+  <!-- main -->
+  <main class="overflow-hidden">
+
+    <!-- object-imgs -->
+    <div>
+      <img src="assets/img/hero-ob-1.png" class="obj obj-h-1" alt="">
+      <img src="assets/img/hero-ob-2.png" class="obj obj-h-2" alt="">
+    </div>
+    <!-- object-imgs-end -->
+
+    <!-- sections-start -->
+    <section class="section hero" id="home">
+      <div class="container">
+        <div class="row align-items-center gx-0">
+          <div class="hero-content">
+            <h1 class="text-white"><span class="fw-normal">Degeneracy Meets</span> Artificial Intelligence</h1>
+            <div class="d-flex align-items-center hero-btns">
+              <a href="https://app.uniswap.org/#/swap?outputCurrency=0xde6f64d799194d5241a355ff57249c5299945250"
+                class="btn btn-main">Buy Now</a>
+              <a href="https://www.dextools.io/app/en/ether/pair-explorer/0xcfac51c3b287373d2a676f9344c714fbf7e9dccd"
+                class="btn btn-second">Chart</a>
+            </div>
+          </div>
+          <div class="hero-img">
+            <img src="assets/img/processor.svg" class="img-fluid" alt="">
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- sections-start-end -->
+
+    <!-- sections-start -->
+    <section class="section about position-relative" id="about">
+      <img src="assets/img/about-ob-1.png" class="obj obj-ab-1" alt="">
+
+      <img src="assets/img/wallet.svg" class="obj obj-ill-1" alt="">
+      <img src="assets/img/bank.svg" class="obj obj-ill-2" alt="">
+      <img src="assets/img/planet.svg" class="obj obj-ill-3" alt="">
+      <img src="assets/img/blocks.svg" class="obj obj-ill-4" alt="">
+      <img src="assets/img/paper.svg" class="obj obj-ill-5" alt="">
+
+      <div class="container">
+        <div class="section-title text-center">
+          <h2><span class="fw-normal">About</span> <span class="gd-text">DegenAI</span></h2>
+        </div>
+        <div class="about-desc mx-auto">
+          <p><strong>DegenAI</strong> is a full suite of Telegram-based and AI-backed utilities for the common trader.
+            With our flagship product, Pennyworth, users can buy, sell, bridge, snipe, copytrade on DEX’s and much more
+            while also being able to link your CEX account and leverage trade CEX coins!
+            <br>
+            <br>
+            <strong>DegenAI</strong> stakers are rewarded shares of the Degen Protocol revenue via The Engine. <br>
+            <br>
+            For more <a href="">information regarding the project</a>, please refer to our <strong>Medium</strong> blog
+            posts.
+          </p>
+        </div>
+      </div>
+    </section>
+    <!-- sections-start-end -->
+
+    <!-- sections-start -->
+    <section class="section token" id="tokenomics">
+      <div class="container">
+        <div class="section-title text-center">
+          <h2>Tokenomics</h2>
+        </div>
+
+        <div class="token-wrapper">
+
+          <div class="token-content">
+            <p>Contract Address:</p>
+            <div class="input-wrapper">
+              <input type="text" id="myInput" value="0xde6f64d799194d5241a355ff57249c5299945250" disabled>
+              <div class="tooltip-2">
+                <button onclick="myFunction()" onmouseout="outFunc()" class="btn-copy">
+                  <span class="tooltiptext" id="myTooltip">Copy to clipboard</span>
+                  <img src="assets/img/files.svg" alt="">
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="toke-dayagram">
+            <div class="token-dayagram-items">
+              <!-- token-item -->
+              <div class="token-item text-end">
+                <h3>5%</h3>
+                <p>Buy Tax</p>
+              </div>
+              <!-- token-item-end -->
+
+              <!-- token-item -->
+              <div class="token-item text-end token-item-pr">
+                <h3>4%</h3>
+                <p>Development</p>
+              </div>
+              <!-- token-item-end -->
+
+              <!-- token-item -->
+              <div class="token-item text-end">
+                <h3>1%</h3>
+                <p>Marketing</p>
+              </div>
+              <!-- token-item-end -->
+
+            </div>
+
+            <div class="token-dayagram-img">
+              <img src="assets/img/Diagram.svg" class="img-fluid" alt="">
+            </div>
+
+            <div class="token-dayagram-items">
+              <!-- token-item -->
+              <div class="token-item">
+                <h3>5%</h3>
+                <p>Sell Tax</p>
+              </div>
+              <!-- token-item-end -->
+
+              <!-- token-item -->
+              <div class="token-item token-item-pl">
+                <h3>4%</h3>
+                <p>Development</p>
+              </div>
+              <!-- token-item-end -->
+
+              <!-- token-item -->
+              <div class="token-item">
+                <h3>1%</h3>
+                <p>Marketing</p>
+              </div>
+              <!-- token-item-end -->
+
+            </div>
+
+          </div>
+
+
+        </div>
+      </div>
+    </section>
+    <!-- sections-start-end -->
+
+    <!-- sections-start -->
+    <section class="section roadmap" id="roadmap">
+      <div class="section-title text-center">
+        <h2>Roadmap</h2>
+      </div>
+
+
+      <div class="roadmap-wrapper">
+        <div class="roadmap-inner">
+          <!-- road-map-item -->
+          <div class="roadmap-item">
+            <div class="roadmap-header">
+              <span>Q1 '23</span>
+            </div>
+            <div class="roadmap-content">
+
+              <h4>Phase 1</h4>
+              <ul>
+                <li>
+                  <span><img src="assets/img/check.svg" alt=""></span>
+                  Project Creation and Launch
+                </li>
+                <li>
+                  <span><img src="assets/img/check.svg" alt=""></span>
+                  Pennyworth Release
+                </li>
+                <li>
+                  <span><img src="assets/img/check.svg" alt=""></span>
+                  100+ holders
+                </li>
+              </ul>
+
+            </div>
+          </div>
+          <!-- road-map-item-end -->
+
+          <!-- road-map-item -->
+          <div class="roadmap-item">
+            <div class="roadmap-header">
+              <span>Q2 '23</span>
+            </div>
+            <div class="roadmap-content">
+
+              <h4>Phase 2</h4>
+              <ul>
+                <li>
+                  <span><img src="assets/img/check.svg" alt=""></span>
+                  200+ holders
+                </li>
+                <li>
+                  <span><img src="assets/img/check.svg" alt=""></span>
+                  The Engine and The Trident Release
+                </li>
+                <li>
+                  <span><img src="assets/img/check.svg" alt=""></span>
+                  Degeneracy Conglomeration Whitepaper Release
+                </li>
+                <li>
+                  <span><img src="assets/img/check.svg" alt=""></span>
+                  Partnerships
+                </li>
+                <li>
+                  <span><img src="assets/img/check.svg" alt=""></span>
+                  Revamped Website
+                </li>
+              </ul>
+
+            </div>
+          </div>
+          <!-- road-map-item-end -->
+
+          <!-- road-map-item -->
+          <div class="roadmap-item active">
+            <div class="roadmap-header">
+              <span>NOW</span>
+            </div>
+            <div class="roadmap-content">
+
+              <h4>Phase 3</h4>
+              <ul>
+                <li>
+                  <span><img src="assets/img/check-o.svg" alt=""></span>
+                  Final Website Iteration + DegenDApp Release
+                </li>
+                <li>
+                  <span><img src="assets/img/check-o.svg" alt=""></span>
+                  The Trident and The Engine Launch
+                </li>
+                <li>
+                  <span><img src="assets/img/check-o.svg" alt=""></span>
+                  Pennyworth Final Iteration Release
+                </li>
+                <li>
+                  <span><img src="assets/img/check-o.svg" alt=""></span>
+                  Revenue Share Begins
+                </li>
+                <li>
+                  <span><img src="assets/img/check-o.svg" alt=""></span>
+                  Conglomeration Outreach Program
+                </li>
+                <li>
+                  <span><img src="assets/img/check-o.svg" alt=""></span>
+                  DegenA[P]I Release
+                </li>
+              </ul>
+
+            </div>
+          </div>
+          <!-- road-map-item-end -->
+
+          <!-- road-map-item -->
+          <div class="roadmap-item roadmap-small">
+            <div class="roadmap-header">
+              <span>Q4 '23</span>
+            </div>
+            <div class="roadmap-content">
+
+              <h4>Phase 4</h4>
+              <ul>
+                <li>
+                  <span><img src="assets/img/check-o.svg" alt=""></span>
+                  ????
+                </li>
+              </ul>
+
+            </div>
+          </div>
+          <!-- road-map-item-end -->
+        </div>
+
+      </div>
+    </section>
+    <!-- sections-start-end -->
+
+    <!-- sections-start -->
+    <section class="section cta">
+      <div class="container">
+        <div class="cta-wrapper">
+          <h2>Start Buying Now</h2>
+
+          <div class="cta-btns">
+            <a href="https://app.uniswap.org/#/swap?outputCurrency=0xde6f64d799194d5241a355ff57249c5299945250"
+              class="btn btn-dark"><span>Buy Now</span></a>
+            <a href="https://www.dextools.io/app/en/ether/pair-explorer/0xcfac51c3b287373d2a676f9344c714fbf7e9dccd"
+              class="btn btn-dark-outline">Chart</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- sections-start-end -->
+
+  </main>
+  <!-- main-end -->
+
+  <!-- footer-start -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-wrapper">
+
+        <!-- footer-copy -->
+        <div class="footer-copy">
+          <p>Copyright © 2023 DegenAI</p>
+        </div>
+        <!-- footer-copy-end -->
+
+        <!-- footer-link -->
+        <div class="footer-link">
+          <a href="">Privacy policy</a>
+          <a href="">Terms and conditions</a>
+        </div>
+        <!-- footer-link-end -->
+
+      </div>
+    </div>
+  </footer>
+  <!-- footer-start-end -->
+
+  <a href="" class="scrollup">
+    <img src="assets/img/up.svg" alt="">
+  </a>
+
+
+  <!-- scripts -->
+  <script src="assets/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/jquery-3.6.0.min.js"></script>
+  <script src="assets/js/swiper-bundle.min.js"></script>
+  <script src="assets/js/scripts.js"></script>
+
+</body>
+
+</html>

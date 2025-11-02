@@ -1,0 +1,604 @@
+/* XX-Large devices (larger desktops, 1400px and up) */
+@media (max-width: 1400px) {
+    .hero-content {
+        max-width: 620px;
+    }
+
+    .hero-img {
+        max-width: 490px;
+    }
+
+    .section.hero {
+        padding: 30px 0px 115px;
+    }
+
+    .hero-content h1 {
+        font-size: 70px;
+        line-height: 82px;
+        margin-bottom: 38px;
+    }
+
+    .header {
+        padding: 32px 0px;
+    }
+
+    .roadmap-inner {
+        max-width: 1160px;
+    }
+
+    .section-title h2 {
+        font-size: 58px;
+        line-height: 66px;
+    }
+
+    html {
+        font-size: 76%;
+    }
+
+    .roadmap-content ul li {
+        font-size: 17px;
+        line-height: 23px;
+    }
+
+    .cta-wrapper h2 {
+        font-size: 58px;
+        line-height: 67px;
+        padding-bottom: 40px;
+        margin-bottom: 50px;
+    }
+
+    .section.about {
+        padding: 100px 0px 320px;
+    }
+}
+
+/* X-Large devices (large desktops, 1200px and up) */
+@media (max-width: 1200px) {
+
+    .hero-content {
+        max-width: 485px;
+    }
+
+    .hero-img {
+        max-width: 445px;
+    }
+
+    .hero-content h1 {
+        font-size: 57px;
+        line-height: 68px;
+        margin-bottom: 38px;
+    }
+
+    .btn {
+        padding: 14px 36px;
+        font-size: 18px;
+        line-height: 26px;
+        border-radius: 16px;
+    }
+
+    .header {
+        padding: 25px 0px;
+    }
+
+    .section.hero {
+        padding: 20px 0px 95px;
+    }
+
+    .section.about {
+        padding: 80px 0px 300px;
+    }
+
+    .obj-ill-5 {
+        right: 40px;
+        bottom: 178px;
+    }
+
+    .obj-ill-1 {
+        left: 11%;
+        top: 2%;
+    }
+
+    .section-title h2 {
+        font-size: 52px;
+        line-height: 56px;
+    }
+
+    .input-wrapper input {
+        font-size: 32px;
+        line-height: 32px;
+    }
+
+    .token-content {
+        max-width: 755px;
+        margin: 0 auto;
+        margin-bottom: 80px;
+    }
+
+    .token-dayagram-img {
+        width: 37.5rem;
+    }
+
+    .roadmap-content ul li {
+        font-size: 16px;
+        line-height: 22px;
+    }
+
+    .roadmap-content h4 {
+        font-size: 28px;
+        line-height: 30px;
+    }
+
+    .roadmap-header span {
+        padding: 10px 35px;
+        font-size: 17px;
+        line-height: 23px;
+    }
+
+    .roadmap-inner {
+        max-width: 935px;
+    }
+
+    .section.roadmap .section-title {
+        margin-bottom: 85px;
+    }
+
+    .section.roadmap {
+        padding: 65px 0px 100px;
+    }
+
+    .section.cta {
+        padding: 75px 0px 100px;
+    }
+
+    .footer {
+        padding: 35px 0px;
+    }
+
+
+
+}
+
+/* Large devices (desktops, 992px and up) */
+@media (max-width: 992px) {
+    .header .navbar-nav {
+        gap: 20px;
+        padding-top: 30px;
+    }
+
+    .header ul.navbar-nav li.nav-item a.nav-link::after {
+        bottom: -8px;
+    }
+
+    .hero-img {
+        order: -1;
+        margin: 0 auto;
+        max-width: 340px;
+        margin-bottom: 27px;
+    }
+
+    .hero-content h1 {
+        font-size: 44px;
+        line-height: 1.3;
+        margin-bottom: 30px;
+        text-align: center;
+    }
+
+    .hero-btns a.btn {
+        min-width: 140px;
+    }
+
+    .btn {
+        padding: 13px 35px;
+        font-size: 17px;
+        line-height: 25px;
+        border-radius: 14px;
+    }
+
+    .btn-second {
+        border: 2px solid #31F3FD;
+    }
+
+    .header {
+        padding: 16px 0px;
+        background: linear-gradient(0deg, #181924, #181924);
+    }
+    .header::after {    
+        opacity: 1;
+    }
+
+    .header ul.navbar-nav li.nav-item a.nav-link {
+        display: inline-block;
+    }
+
+    .section.hero {
+        padding: 10px 0px 80px;
+    }
+
+    .obj-ill-5 {
+        right: 22px;
+        bottom: 155px;
+        max-width: 98px;
+    }
+
+    .obj-ill-4 {
+        bottom: 50px;
+        left: 51%;
+        max-width: 89px;
+    }
+
+    .section-title h2 {
+        font-size: 46px;
+        line-height: 46px;
+    }
+
+    .obj-ill-3 {
+        bottom: 11%;
+        left: 54px;
+        max-width: 125px;
+    }
+
+    .obj-ill-1 {
+        left: 9%;
+        top: 3%;
+        max-width: 113px;
+    }
+
+    .obj-ill-2 {
+        right: 8%;
+        top: 1%;
+        max-width: 115px;
+    }
+
+    .token-item p {
+        font-size: 16px;
+    }
+
+    .input-wrapper input {
+        font-size: 28px;
+        line-height: 30px;
+    }
+
+    .token-content {
+        max-width: 660px;
+        margin-bottom: 60px;
+    }
+
+    .roadmap-header span {
+        padding: 9px 33px;
+        font-size: 15px;
+        line-height: 23px;
+    }
+
+    .roadmap-inner {
+        max-width: 769px;
+    }
+
+    .roadmap-content ul li span {
+        width: 16px;
+    }
+
+    .roadmap-content ul li {
+        font-size: 15px;
+        line-height: 20px;
+        gap: 8px;
+    }
+
+    .roadmap-content h4 {
+        font-size: 25px;
+        line-height: 30px;
+    }
+
+    .cta-wrapper h2 {
+        font-size: 44px;
+        line-height: 54px;
+        padding-bottom: 32px;
+        margin-bottom: 41px;
+    }
+
+    .cta-btns a.btn {
+        width: 150px;
+    }
+
+    .section.cta {
+        padding: 60px 0px 85px;
+    }
+
+    .footer {
+        padding: 25px 0px;
+    }
+
+    p {
+        font-size: 18px;
+        line-height: 29px;
+    }
+
+    .section.about {
+        padding: 80px 0px 230px;
+    }
+
+    .hero-content {
+        max-width: 100%;
+    }
+
+    .hero-btns {
+        gap: 20px;
+        justify-content: center;
+    }
+
+    .hero-content .fw-normal {
+        display: block;
+    }
+
+    html {
+        font-size: 65%;
+    }
+}
+
+/*  Medium devices (tablets, 768px and up) */
+@media (max-width: 768px) {
+    .footer {
+        padding: 19px 0px;
+    }
+
+    .footer-link {
+        gap: 24px;
+    }
+
+
+    .btn {
+        padding: 12px 28px;
+        font-size: 15px;
+        line-height: 22px;
+        border-radius: 12px;
+    }
+
+    .cta-btns a.btn {
+        width: 130px;
+    }
+
+    .cta-btns {
+        gap: 17px;
+    }
+
+    .cta-wrapper h2 {
+        font-size: 40px;
+        line-height: 44px;
+        padding-bottom: 29px;
+        margin-bottom: 35px;
+    }
+
+    .section.cta {
+        padding: 55px 0px 60px;
+    }
+
+    .roadmap-inner {
+        flex-wrap: wrap;
+    }
+
+    .roadmap-wrapper::after {
+        display: none;
+    }
+
+    .roadmap-item {
+        width: 50%;
+        padding: 0 20px;
+        margin-bottom: 35px;
+    }
+
+    .roadmap-header {
+        margin-bottom: 25px;
+    }
+
+    .section-title h2 {
+        font-size: 38px;
+        line-height: 38px;
+    }
+
+    .section-title::after {
+        bottom: 5px;
+        width: 92px;
+    }
+
+    .input-wrapper input {
+        font-size: 20px;
+        line-height: 25px;
+    }
+
+    .token-content {
+        max-width: 489px;
+        margin-bottom: 36px;
+    }
+
+    html {
+        font-size: 46%;
+    }
+
+    .token-item p {
+        font-size: 13px;
+    }
+
+    .toke-dayagram {
+        gap: 0.115rem !important;
+    }
+
+    .section.token {
+        padding: 70px 0px 45px;
+    }
+
+    .obj-ill-2 {
+        right: 6%;
+        top: 1%;
+        max-width: 95px;
+    }
+
+    .obj-ill-1 {
+        left: 6%;
+        top: 3%;
+        max-width: 105px;
+    }
+
+    .navbar-toggler-icon {
+        width: 2.5em;
+        height: 2.5em;
+    }
+
+
+}
+
+/* Small devices  */
+@media (max-width: 576px) {
+
+    .navbar-brand {
+        width: 160px !important;
+        display: block;
+    }
+
+    .navbar-brand img {
+        max-width: 100%;
+    }
+
+    .header {
+        padding: 11px 5px;
+    }
+
+    .hero-img {
+        max-width: 270px;
+        margin-bottom: 16px;
+    }
+
+    .hero-content h1 {
+        font-size: 36px;
+        margin-bottom: 28px;
+    }
+
+    .hero-btns {
+        gap: 17px;
+    }
+
+    .hero-btns a.btn {
+        min-width: 130px;
+    }
+
+    p {
+        font-size: 17px;
+        line-height: 25px;
+    }
+
+    .about-desc {
+        padding: 0 10px;
+    }
+
+    .section.about .section-title {
+        margin-bottom: 25px;
+    }
+
+    .section-title::after {
+        bottom: 8px;
+        width: 85px;
+    }
+
+    .obj-ill-1 {
+        left: 1%;
+        top: 2%;
+        max-width: 81px;
+    }
+
+    .section-title h2 {
+        font-size: 34px;
+        line-height: 36px;
+    }
+
+    .obj-ill-2 {
+        right: 0%;
+        top: 3%;
+        max-width: 81px;
+    }
+
+    .obj-ill-5 {
+        right: 8px;
+        bottom: 75px;
+        max-width: 85px;
+    }
+
+    .obj-ill-4 {
+        bottom: 20px;
+        left: 52%;
+        max-width: 62px;
+    }
+
+    .obj-ill-3 {
+        bottom: 9%;
+        left: 15px;
+        max-width: 102px;
+    }
+
+    .section.about {
+        padding: 78px 0px 174px;
+    }
+
+    .section.hero {
+        padding: 10px 0px 55px;
+    }
+
+    .container {
+        padding: 0 15px;
+    }
+
+    .cta-wrapper h2 {
+        font-size: 34px;
+        line-height: 36px;
+        padding-bottom: 25px;
+        margin-bottom: 28px;
+    }
+
+    .cta-wrapper h2::after {
+        width: 101px;
+    }
+
+    .section.cta {
+        padding: 47px 0px 50px;
+    }
+
+    .footer-wrapper {
+        flex-direction: column;
+    }
+
+    .footer-copy {
+        margin-bottom: 8px;
+    }
+
+    .section.roadmap {
+        padding: 50px 0px 55px;
+    }
+
+    .section.roadmap .section-title {
+        margin-bottom: 52px;
+    }
+
+    .roadmap-item {
+        width: 100%;
+        padding: 0 23px;
+        margin-bottom: 38px;
+    }
+
+    html {
+        font-size: 30%;
+    }.token-item p {
+        font-size: 10px;
+        font-weight: 500;
+    }.toke-dayagram {
+        gap: 0.02rem !important;
+        position: relative;
+        left: -9px;
+    }.navbar-toggler-icon {
+        width: 3.5em;
+        height: 3.5em;
+    }.cta-btns a.btn {
+        width: 120px;
+    }.btn {
+        padding: 11px 26px;
+        font-size: 14px;
+        line-height: 20px;
+        border-radius: 10px;
+    }
+}
